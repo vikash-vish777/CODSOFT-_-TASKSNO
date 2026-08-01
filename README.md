@@ -1,55 +1,173 @@
 # CODSOFT-_-TASKSNO
-# 🏧 ATM Interface System (Java GUI)
+
+---
+
+# 🏧 1. ATM Interface System
 
 ## 📌 Project Overview
 
-The **ATM Interface System** is a Java-based desktop application developed using **Java Swing GUI**.  
-It simulates the basic operations of an Automated Teller Machine (ATM), allowing users to deposit money, withdraw money, and check account balance through an interactive graphical interface.
+The ATM Interface System is a Java Swing-based desktop application that simulates basic ATM operations.
 
-This project demonstrates **Object-Oriented Programming (OOP)** concepts, GUI development, event handling, and basic banking operations.
+Users can perform banking operations through a professional graphical interface.
 
----
+## ✨ Features
 
-## 🚀 Features
+- Deposit money
+- Withdraw money
+- Check account balance
+- Balance validation
+- Transaction messages
+- User-friendly GUI interface
 
-### 💳 Account Management
-- Create and manage a bank account.
-- Store and update account balance.
-- Secure balance modification through methods.
+## 🛠 Technologies Used
 
-### 💰 Deposit Money
-- Users can deposit money into their account.
-- Validates the entered amount.
-- Updates balance automatically.
+- Java
+- Java Swing
+- Event Handling
+- Object-Oriented Programming
 
-### 💸 Withdraw Money
-- Users can withdraw money.
-- Checks available balance before withdrawal.
-- Prevents invalid transactions.
+## 🏗️ Classes Used
 
-### 💵 Check Balance
-- Displays the current account balance.
-- Provides real-time balance updates.
+### BankAccount
+- Stores account balance
+- Handles deposit and withdrawal operations
 
-### 🖥️ GUI Interface
-- Professional Java Swing-based user interface.
-- Interactive buttons and input fields.
-- Message dialogs for transaction status.
+### ATM
+- Controls ATM transactions
+- Connects ATM with bank account
 
----
+### ATMInterface
+- Creates graphical interface
+- Handles user interactions
 
-## 🛠️ Technologies Used
-
-- **Programming Language:** Java
-- **GUI Framework:** Java Swing
-- **IDE:** Eclipse / IntelliJ IDEA / VS Code
-- **Concepts Used:**
-  - Object-Oriented Programming
-  - Classes and Objects
-  - Encapsulation
-  - Event Handling
-  - Exception Handling
 
 ---
 
-## 📂 Project Structure
+# 📝 2. Quiz Application With Timer
+
+## 📌 Project Overview
+
+The Quiz Application With Timer is an interactive Java GUI application that allows users to answer multiple-choice questions within a limited time.
+
+The system automatically evaluates answers and displays the final score.
+
+## ✨ Features
+
+- Multiple-choice questions
+- Timer for each question
+- One question displayed at a time
+- Automatic answer submission
+- Score calculation
+- Correct and incorrect answer summary
+- Add new questions dynamically
+
+## 🛠 Technologies Used
+
+- Java
+- Java Swing
+- Timer Class
+- ArrayList
+- Event Handling
+
+## 🏗️ Classes Used
+
+### Question Management
+- Stores questions
+- Stores options
+- Stores correct answers
+
+### QuizApplication
+- Displays questions
+- Handles timer
+- Calculates score
+- Shows results
+
+
+---
+
+# 🎓 3. Student Course Registration System
+
+## 📌 Project Overview
+
+The Student Course Registration System is a Java Swing-based application designed to manage student course enrollment.
+
+Students can view available courses, register for courses, and drop registered courses.
+
+## ✨ Features
+
+- Course database management
+- Student information management
+- Display available courses
+- Register for courses
+- Drop courses
+- View registered courses
+- Seat availability checking
+- Add new courses
+
+## 🛠 Technologies Used
+
+- Java
+- Java Swing
+- JTable
+- ArrayList
+- OOP Concepts
+
+## 🏗️ Classes Used
+
+### Course Class
+Handles:
+- Course code
+- Course title
+- Description
+- Capacity
+- Schedule
+- Available seats
+
+
+### Student Class
+Handles:
+- Student information
+- Registered courses
+
+
+### StudentCourseRegistrationSystem
+Handles:
+- GUI interface
+- Course registration
+- Course removal
+- User actions
+
+
+---
+
+# 💻 Common Concepts Used
+
+All projects implement:
+
+✅ Object-Oriented Programming  
+✅ Classes and Objects  
+✅ Encapsulation  
+✅ Event Handling  
+✅ GUI Development  
+✅ Exception Handling  
+✅ Data Management using Collections  
+
+---
+
+# ▶️ How to Run Projects
+
+## Requirements
+
+- Java JDK 17 or above
+- Any Java IDE:
+  - Eclipse
+  - IntelliJ IDEA
+  - VS Code
+
+
+## Run Steps
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/Java-GUI-Projects.git
